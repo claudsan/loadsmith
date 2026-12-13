@@ -4,7 +4,7 @@ const I18N = {
     nav_features: 'Funcionalidades',
     nav_executive: 'Relatório Executivo',
     nav_manual: 'Manual de Uso',
-    nav_sibling: '🔥 Hooksmith',
+    nav_sibling: '⚡ Família *Smith',
     nav_shortcuts: 'Atalhos',
     badge_local: '100% Local & Offline',
     badge_privacy: 'Zero Nuvem • Segredos Protegidos',
@@ -118,18 +118,34 @@ const I18N = {
     m6_title: 'Comparando Antes vs. Depois e Exportando o Relatório Executivo',
     m6_desc:
       'Toda execução fica salva localmente. Abra <strong>Antes vs. Depois</strong> para comprovar melhorias entre duas versões da sua API, ou clique em <strong>Relatório Executivo</strong> para simular metas de pico e exportar o parecer completo em PDF ou HTML.',
-    sib_eyebrow: '🔥 CONHEÇA SEU IRMÃO DE FORJA • ECOSSISTEMA LOCAL',
-    sib_title: '<span class="hooksmith-accent">Hooksmith</span> — A Forja Local de APIs & Webhooks',
-    sib_desc:
-      'O <strong>LoadSmith</strong> e o <strong>Hooksmith</strong> nasceram da mesma filosofia: ferramentas de desktop rápidas, elegantes, 100% offline, em 3 idiomas e livres de nuvem. Enquanto o LoadSmith coloca suas APIs à prova sob carga, o Hooksmith intercepta tráfego, cria mocks HTTP/HTTPS com SSL automático, dispara callbacks assíncronos e faz replay de webhooks em tempo real.',
-    sib_p1: '🔒 Listeners HTTP & HTTPS (Auto SSL)',
-    sib_p2: '🚀 Callbacks Assíncronos Nativos',
-    sib_p3: '✨ Inspector Pretty/Raw & Replay',
-    sib_p4: '💚 100% Local & Open Source',
-    sib_cta_site: '🌐 Conhecer o Hooksmith',
-    sib_cta_repo: '⭐ Hooksmith no GitHub',
-    sib_synergy:
-      '<strong>Combo Perfeito no Desktop:</strong> Suba mocks HTTPS e callbacks de gateways no <strong>Hooksmith</strong> para desenvolver sua integração, e depois use o <strong>LoadSmith</strong> para validar o fluxo ponta a ponta e medir quanto seu serviço aguenta!',
+    fam_eyebrow: '⚡ A FAMÍLIA *SMITH • ECOSSISTEMA LOCAL',
+    fam_title: 'Mesma forja, mesma filosofia: ferramentas local-first de dev para dev',
+    fam_subtitle:
+      'O <strong>LoadSmith</strong>, o <strong>Hooksmith</strong> e o <strong>MessageSmith</strong> nasceram do mesmo propósito: ferramentas de desktop rápidas, 100% offline, em 3 idiomas e open source.',
+    fam_hook_role: 'HTTP • WEBHOOKS • MOCKS',
+    fam_hook_desc:
+      'Forja Local de APIs e Webhooks — intercepte tráfego HTTP/HTTPS com SSL automático, crie regras de mock, dispare callbacks assíncronos e faça replay offline.',
+    fam_hook_p1: '🔒 HTTP & HTTPS (Auto SSL)',
+    fam_hook_p2: '🚀 Callbacks Assíncronos',
+    fam_hook_p3: '✨ Inspector & Replay',
+    fam_hook_cta_site: '🌐 Conhecer Hooksmith',
+    fam_load_role: 'SMOKE • LOAD • EXECUTIVE REPORT',
+    fam_load_desc:
+      'Forja Local de Smoke & Load Tests — valide fluxos encadeados com CSV e .env, monitore percentis em tempo real e exporte Relatórios Executivos em PDF/HTML.',
+    fam_load_p1: '⚡ Smoke Fail-Fast & Load',
+    fam_load_p2: '📊 Telemetria p50 / p95 / p99',
+    fam_load_p3: '📄 Relatório Executivo',
+    fam_here: '📍 Você está aqui',
+    fam_msg_role: 'KAFKA • RABBITMQ • DLQ',
+    fam_msg_desc:
+      'Forja Local de Kafka & RabbitMQ — inspecione tópicos e filas com Safe Peek, reprocesse DLQs com throttling e Dry Run, monitore lag e gerencie schemas.',
+    fam_msg_p1: '📡 Kafka & Schema Registry',
+    fam_msg_p2: '🐇 Safe Peek & Replay DLQ',
+    fam_msg_p3: '🕸️ Topologia SVG & Saúde',
+    fam_msg_cta_site: '🌐 Conhecer MessageSmith',
+    fam_cta_repo: '⭐ GitHub',
+    fam_synergy:
+      '<strong>Combo Completo no Desktop:</strong> Suba mocks HTTPS e callbacks no <strong>Hooksmith</strong>, valide o fluxo e estresse a API no <strong>LoadSmith</strong>, e inspecione os eventos no <strong>Kafka / RabbitMQ</strong> ou faça replay de DLQs no <strong>MessageSmith</strong> — tudo 100% offline!',
     sc_eyebrow: '⌨️ PRODUTIVIDADE & PRIVACIDADE',
     sc_title: 'Atalhos de Teclado & Armazenamento 100% Local',
     sc_run: 'Executar cenário selecionado (com confirmação)',
@@ -140,14 +156,14 @@ const I18N = {
     sc_reset_zoom: 'Restaurar zoom padrão (100%)',
     storage_note:
       '🔒 <strong>Armazenamento 100% Local & Offline:</strong> Windows: <code>%APPDATA%/LoadSmith</code> • macOS: <code>~/Library/Application Support/LoadSmith</code> • Linux: <code>~/.config/LoadSmith</code>',
-    footer_sibling: 'App irmão:',
+    footer_sibling: 'Apps irmãos:',
   },
   en: {
     nav_story: 'The Origin',
     nav_features: 'Capabilities',
     nav_executive: 'Executive Report',
     nav_manual: 'User Manual',
-    nav_sibling: '🔥 Hooksmith',
+    nav_sibling: '⚡ Smith Family',
     nav_shortcuts: 'Shortcuts',
     badge_local: '100% Local & Offline',
     badge_privacy: 'Zero Cloud • Protected Secrets',
@@ -261,18 +277,34 @@ const I18N = {
     m6_title: 'Comparing Before vs. After & Exporting the Executive Report',
     m6_desc:
       'Every run is saved locally. Open <strong>Before vs. After</strong> to prove performance gains across releases, or click <strong>Executive Report</strong> to simulate peak targets and export a polished PDF or HTML report.',
-    sib_eyebrow: '🔥 MEET ITS SIBLING APP • LOCAL FORGE ECOSYSTEM',
-    sib_title: '<span class="hooksmith-accent">Hooksmith</span> — The Local API & Webhook Forge',
-    sib_desc:
-      '<strong>LoadSmith</strong> and <strong>Hooksmith</strong> share the exact same DNA: fast, craft-focused desktop tools that work 100% offline, speak 3 languages, and keep your data off the cloud. While LoadSmith stress-tests your APIs under load, Hooksmith intercepts traffic, mocks HTTP/HTTPS endpoints with auto-SSL, triggers automated async callbacks, and replays webhooks in real time.',
-    sib_p1: '🔒 HTTP & HTTPS Listeners (Auto SSL)',
-    sib_p2: '🚀 Native Async Webhook Callbacks',
-    sib_p3: '✨ Pretty/Raw Inspector & Replay',
-    sib_p4: '💚 100% Local & Open Source',
-    sib_cta_site: '🌐 Explore Hooksmith',
-    sib_cta_repo: '⭐ Hooksmith on GitHub',
-    sib_synergy:
-      '<strong>Ultimate Desktop Power Duo:</strong> Spin up HTTPS mocks and async payment callbacks in <strong>Hooksmith</strong> while building your integration, then point <strong>LoadSmith</strong> at your service to validate end-to-end throughput and SLA headroom!',
+    fam_eyebrow: '⚡ THE *SMITH FAMILY • LOCAL FORGE ECOSYSTEM',
+    fam_title: 'Same forge, same philosophy: local-first tools from dev to dev',
+    fam_subtitle:
+      '<strong>LoadSmith</strong>, <strong>Hooksmith</strong>, and <strong>MessageSmith</strong> share the exact same DNA: fast, craft-focused desktop tools that work 100% offline, speak 3 languages, and are open source.',
+    fam_hook_role: 'HTTP • WEBHOOKS • MOCKS',
+    fam_hook_desc:
+      'Local API & Webhook Forge — intercept HTTP/HTTPS traffic with auto-SSL, create mock rules, trigger async callbacks, and replay webhooks offline.',
+    fam_hook_p1: '🔒 HTTP & HTTPS (Auto SSL)',
+    fam_hook_p2: '🚀 Async Callbacks',
+    fam_hook_p3: '✨ Inspector & Replay',
+    fam_hook_cta_site: '🌐 Explore Hooksmith',
+    fam_load_role: 'SMOKE • LOAD • EXECUTIVE REPORT',
+    fam_load_desc:
+      'Local Smoke & Load Forge — validate multi-step API flows with CSV & .env, monitor real-time percentiles, and export PDF/HTML Executive Reports.',
+    fam_load_p1: '⚡ Fail-Fast Smoke & Load',
+    fam_load_p2: '📊 Telemetry p50 / p95 / p99',
+    fam_load_p3: '📄 Executive Report',
+    fam_here: '📍 You are here',
+    fam_msg_role: 'KAFKA • RABBITMQ • DLQ',
+    fam_msg_desc:
+      'Local Kafka & RabbitMQ Forge — inspect topics and queues with Safe Peek, replay DLQs with throttling and Dry Run, monitor lag, and manage schemas.',
+    fam_msg_p1: '📡 Kafka & Schema Registry',
+    fam_msg_p2: '🐇 Safe Peek & DLQ Replay',
+    fam_msg_p3: '🕸️ SVG Topology & Health',
+    fam_msg_cta_site: '🌐 Explore MessageSmith',
+    fam_cta_repo: '⭐ GitHub',
+    fam_synergy:
+      '<strong>Full Desktop Combo:</strong> Spin up HTTPS mocks and callbacks in <strong>Hooksmith</strong>, validate and stress-test your API in <strong>LoadSmith</strong>, and inspect <strong>Kafka / RabbitMQ</strong> events or replay DLQs in <strong>MessageSmith</strong> — 100% offline!',
     sc_eyebrow: '⌨️ PRODUCTIVITY & PRIVACY',
     sc_title: 'Keyboard Shortcuts & 100% Local Storage',
     sc_run: 'Run selected scenario (opens pre-flight check)',
@@ -283,14 +315,14 @@ const I18N = {
     sc_reset_zoom: 'Reset UI zoom to default (100%)',
     storage_note:
       '🔒 <strong>100% Local & Offline Storage:</strong> Windows: <code>%APPDATA%/LoadSmith</code> • macOS: <code>~/Library/Application Support/LoadSmith</code> • Linux: <code>~/.config/LoadSmith</code>',
-    footer_sibling: 'Sibling app:',
+    footer_sibling: 'Sibling apps:',
   },
   es: {
     nav_story: 'El Origen',
     nav_features: 'Funcionalidades',
     nav_executive: 'Informe Ejecutivo',
     nav_manual: 'Manual de Uso',
-    nav_sibling: '🔥 Hooksmith',
+    nav_sibling: '⚡ Familia *Smith',
     nav_shortcuts: 'Atajos',
     badge_local: '100% Local y Offline',
     badge_privacy: 'Cero Nube • Secretos Protegidos',
@@ -404,18 +436,34 @@ const I18N = {
     m6_title: 'Comparar Antes vs. Después y Exportar el Informe Ejecutivo',
     m6_desc:
       'Cada ejecución se guarda localmente. Abre <strong>Antes vs. Después</strong> para demostrar mejoras entre versiones o haz clic en <strong>Informe Ejecutivo</strong> para simular picos y exportar en PDF o HTML.',
-    sib_eyebrow: '🔥 CONOCE A SU APP HERMANA • ECOSISTEMA FORGE LOCAL',
-    sib_title: '<span class="hooksmith-accent">Hooksmith</span> — La Forja Local de APIs y Webhooks',
-    sib_desc:
-      '<strong>LoadSmith</strong> y <strong>Hooksmith</strong> comparten la misma filosofía: aplicaciones de escritorio rápidas, elegantes, 100% offline, en 3 idiomas y sin nube. Mientras LoadSmith pone a prueba tus APIs bajo carga, Hooksmith intercepta tráfico, simula mocks HTTP/HTTPS con SSL automático, dispara callbacks asíncronos y repite webhooks en tiempo real.',
-    sib_p1: '🔒 Listeners HTTP y HTTPS (Auto SSL)',
-    sib_p2: '🚀 Callbacks Asíncronos Nativos',
-    sib_p3: '✨ Inspector Pretty/Raw y Replay',
-    sib_p4: '💚 100% Local y Open Source',
-    sib_cta_site: '🌐 Conocer Hooksmith',
-    sib_cta_repo: '⭐ Hooksmith en GitHub',
-    sib_synergy:
-      '<strong>Dúo Perfecto en tu Escritorio:</strong> Levanta mocks HTTPS y callbacks asíncronos en <strong>Hooksmith</strong> mientras desarrollas tu integración, ¡y luego usa <strong>LoadSmith</strong> para validar el flujo completo y medir cuánto soporta tu servicio!',
+    fam_eyebrow: '⚡ LA FAMILIA *SMITH • ECOSISTEMA LOCAL',
+    fam_title: 'Misma forja, misma filosofía: herramientas local-first de dev a dev',
+    fam_subtitle:
+      '<strong>LoadSmith</strong>, <strong>Hooksmith</strong> y <strong>MessageSmith</strong> comparten la misma filosofía: apps de escritorio rápidas, 100% offline, en 3 idiomas y open source.',
+    fam_hook_role: 'HTTP • WEBHOOKS • MOCKS',
+    fam_hook_desc:
+      'Forja Local de APIs y Webhooks — intercepta tráfico HTTP/HTTPS con SSL automático, crea reglas de mock, dispara callbacks asíncronos y haz replay offline.',
+    fam_hook_p1: '🔒 HTTP y HTTPS (Auto SSL)',
+    fam_hook_p2: '🚀 Callbacks Asíncronos',
+    fam_hook_p3: '✨ Inspector y Replay',
+    fam_hook_cta_site: '🌐 Conocer Hooksmith',
+    fam_load_role: 'SMOKE • LOAD • INFORME EJECUTIVO',
+    fam_load_desc:
+      'Forja Local de Smoke y Load Tests — valida flujos encadenados con CSV y .env, monitorea percentiles en tiempo real y exporta Informes Ejecutivos en PDF/HTML.',
+    fam_load_p1: '⚡ Smoke Fail-Fast y Carga',
+    fam_load_p2: '📊 Telemetría p50 / p95 / p99',
+    fam_load_p3: '📄 Informe Ejecutivo',
+    fam_here: '📍 Estás aquí',
+    fam_msg_role: 'KAFKA • RABBITMQ • DLQ',
+    fam_msg_desc:
+      'Forja Local de Kafka y RabbitMQ — inspecciona tópicos y colas con Safe Peek, reenvía DLQs con throttling y Dry Run, monitorea lag y gestiona schemas.',
+    fam_msg_p1: '📡 Kafka y Schema Registry',
+    fam_msg_p2: '🐇 Safe Peek y Replay DLQ',
+    fam_msg_p3: '🕸️ Topología SVG y Salud',
+    fam_msg_cta_site: '🌐 Conocer MessageSmith',
+    fam_cta_repo: '⭐ GitHub',
+    fam_synergy:
+      '<strong>Combo Completo en el Escritorio:</strong> Levanta mocks HTTPS y callbacks en <strong>Hooksmith</strong>, valida el flujo y estresa la API en <strong>LoadSmith</strong>, e inspecciona los eventos en <strong>Kafka / RabbitMQ</strong> o reenvía DLQs en <strong>MessageSmith</strong> — ¡100% offline!',
     sc_eyebrow: '⌨️ PRODUCTIVIDAD Y PRIVACIDAD',
     sc_title: 'Atajos de Teclado y Almacenamiento 100% Local',
     sc_run: 'Ejecutar escenario seleccionado (con confirmación)',
@@ -426,7 +474,7 @@ const I18N = {
     sc_reset_zoom: 'Restaurar zoom predeterminado (100%)',
     storage_note:
       '🔒 <strong>Almacenamiento 100% Local y Offline:</strong> Windows: <code>%APPDATA%/LoadSmith</code> • macOS: <code>~/Library/Application Support/LoadSmith</code> • Linux: <code>~/.config/LoadSmith</code>',
-    footer_sibling: 'App hermana:',
+    footer_sibling: 'Apps hermanas:',
   },
 };
 

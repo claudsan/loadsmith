@@ -41,7 +41,7 @@
         <a href="#features" data-i18n="nav_features">Funcionalidades</a>
         <a href="#executive" class="nav-accent" data-i18n="nav_executive">Relatório Executivo</a>
         <a href="#manual" data-i18n="nav_manual">Manual de Uso</a>
-        <a href="#sibling" class="nav-sibling" data-i18n="nav_sibling">🔥 Hooksmith</a>
+        <a href="#family" class="nav-sibling" data-i18n="nav_sibling">⚡ Família *Smith</a>
         <a href="#shortcuts" data-i18n="nav_shortcuts">Atalhos</a>
       </nav>
 
@@ -648,53 +648,98 @@
       </div>
     </section>
 
-    <!-- 6. Sibling App Section — Hooksmith -->
-    <section id="sibling">
+    <!-- 6. *Smith Family Section — Hooksmith, LoadSmith & MessageSmith -->
+    <section id="family">
+      <span id="sibling" aria-hidden="true"></span>
       <div class="container">
-        <div class="sibling-showcase">
-          <div>
-            <span class="sibling-eyebrow" data-i18n="sib_eyebrow">🔥 CONHEÇA SEU IRMÃO DE FORJA • ECOSSISTEMA
-              LOCAL</span>
-            <h2 data-i18n="sib_title">
-              <span class="hooksmith-accent">Hooksmith</span> — A Forja Local de APIs &amp; Webhooks
-            </h2>
-            <p class="sibling-desc" data-i18n="sib_desc">
-              O <strong>LoadSmith</strong> e o <strong>Hooksmith</strong> nasceram da mesma filosofia: ferramentas de
-              desktop rápidas, elegantes, 100% offline, em 3 idiomas e livres de nuvem. Enquanto o LoadSmith coloca suas
-              APIs à prova sob carga, o Hooksmith intercepta tráfego, cria mocks HTTP/HTTPS com SSL automático, dispara
-              callbacks assíncronos e faz replay de webhooks em tempo real.
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="fam_eyebrow">⚡ A FAMÍLIA *SMITH • ECOSSISTEMA LOCAL</span>
+          <h2 data-i18n="fam_title">Mesma forja, mesma filosofia: ferramentas local-first de dev para dev</h2>
+          <p data-i18n="fam_subtitle">
+            O <strong>LoadSmith</strong>, o <strong>Hooksmith</strong> e o <strong>MessageSmith</strong> nasceram do mesmo propósito: ferramentas de desktop rápidas, 100% offline, em 3 idiomas e open source.
+          </p>
+        </div>
+
+        <div class="family-grid">
+          <!-- Hooksmith -->
+          <div class="family-card family-hooksmith">
+            <div class="family-logo">
+              <img src="assets/hooksmith-logo.png" alt="Hooksmith — Local API & Webhook Forge" />
+            </div>
+            <span class="family-role" data-i18n="fam_hook_role">HTTP • WEBHOOKS • MOCKS</span>
+            <h3>Hooksmith</h3>
+            <p class="family-desc" data-i18n="fam_hook_desc">
+              Forja Local de APIs e Webhooks — intercepte tráfego HTTP/HTTPS com SSL automático, crie regras de mock, dispare callbacks assíncronos e faça replay offline.
             </p>
-
-            <div class="sibling-pills">
-              <span class="sibling-pill" data-i18n="sib_p1">🔒 Listeners HTTP &amp; HTTPS (Auto SSL)</span>
-              <span class="sibling-pill" data-i18n="sib_p2">🚀 Callbacks Assíncronos Nativos</span>
-              <span class="sibling-pill" data-i18n="sib_p3">✨ Inspector Pretty/Raw &amp; Replay</span>
-              <span class="sibling-pill" data-i18n="sib_p4">💚 100% Local &amp; Open Source</span>
+            <div class="family-pills">
+              <span class="family-pill" data-i18n="fam_hook_p1">🔒 HTTP &amp; HTTPS (Auto SSL)</span>
+              <span class="family-pill" data-i18n="fam_hook_p2">🚀 Callbacks Assíncronos</span>
+              <span class="family-pill" data-i18n="fam_hook_p3">✨ Inspector &amp; Replay</span>
             </div>
-
-            <div class="sibling-actions">
-              <a href="https://claudsan.github.io/hooksmith/" target="_blank" rel="noopener" class="btn btn-hooksmith"
-                data-i18n="sib_cta_site">🌐 Conhecer o Hooksmith</a>
-              <a href="https://github.com/claudsan/hooksmith" target="_blank" rel="noopener" class="btn btn-secondary"
-                data-i18n="sib_cta_repo">⭐ Hooksmith no GitHub</a>
+            <div class="family-actions">
+              <a href="https://claudsan.github.io/hooksmith/" target="_blank" rel="noopener"
+                class="btn btn-hooksmith btn-sm" data-i18n="fam_hook_cta_site">🌐 Conhecer Hooksmith</a>
+              <a href="https://github.com/claudsan/hooksmith" target="_blank" rel="noopener"
+                class="btn btn-secondary btn-sm" data-i18n="fam_cta_repo">⭐ GitHub</a>
             </div>
           </div>
 
-          <div class="sibling-card-visual">
-            <img src="assets/hooksmith-logo.png" alt="Hooksmith — Local API & Webhook Forge" class="sibling-logo" />
-            <div class="synergy-box">
-              <div class="synergy-flow">
-                <span class="synergy-node-ls">⚡ LoadSmith</span>
-                <span style="color:var(--fg-subtle);">⇄</span>
-                <span class="synergy-node-hs">🔥 Hooksmith</span>
-              </div>
-              <p data-i18n="sib_synergy">
-                <strong>Combo Perfeito no Desktop:</strong> Suba mocks HTTPS e callbacks de gateways no
-                <strong>Hooksmith</strong> para desenvolver sua integração, e depois use o <strong>LoadSmith</strong>
-                para validar o fluxo ponta a ponta e medir quanto seu serviço aguenta!
-              </p>
+          <!-- LoadSmith (current) -->
+          <div class="family-card family-current">
+            <div class="family-logo">
+              <img src="assets/loadsmith-logo.png" alt="LoadSmith — Local Smoke & Load Forge" />
+            </div>
+            <span class="family-role" data-i18n="fam_load_role">SMOKE • LOAD • EXECUTIVE REPORT</span>
+            <h3>LoadSmith</h3>
+            <p class="family-desc" data-i18n="fam_load_desc">
+              Forja Local de Smoke &amp; Load Tests — valide fluxos encadeados com CSV e .env, monitore percentis em tempo real e exporte Relatórios Executivos em PDF/HTML.
+            </p>
+            <div class="family-pills">
+              <span class="family-pill" data-i18n="fam_load_p1">⚡ Smoke Fail-Fast &amp; Load</span>
+              <span class="family-pill" data-i18n="fam_load_p2">📊 Telemetria p50 / p95 / p99</span>
+              <span class="family-pill" data-i18n="fam_load_p3">📄 Relatório Executivo</span>
+            </div>
+            <div class="family-actions">
+              <span class="family-current-badge" data-i18n="fam_here">📍 Você está aqui</span>
             </div>
           </div>
+
+          <!-- MessageSmith -->
+          <div class="family-card family-messagesmith">
+            <div class="family-logo">
+              <img src="assets/messagesmith-logo.png" alt="MessageSmith — Local Kafka & RabbitMQ Forge" />
+            </div>
+            <span class="family-role" data-i18n="fam_msg_role">KAFKA • RABBITMQ • DLQ</span>
+            <h3>MessageSmith</h3>
+            <p class="family-desc" data-i18n="fam_msg_desc">
+              Forja Local de Kafka &amp; RabbitMQ — inspecione tópicos e filas com Safe Peek, reprocesse DLQs com throttling e Dry Run, monitore lag e gerencie schemas.
+            </p>
+            <div class="family-pills">
+              <span class="family-pill" data-i18n="fam_msg_p1">📡 Kafka &amp; Schema Registry</span>
+              <span class="family-pill" data-i18n="fam_msg_p2">🐇 Safe Peek &amp; Replay DLQ</span>
+              <span class="family-pill" data-i18n="fam_msg_p3">🕸️ Topologia SVG &amp; Saúde</span>
+            </div>
+            <div class="family-actions">
+              <a href="https://claudsan.github.io/messagesmith/" target="_blank" rel="noopener"
+                class="btn btn-messagesmith btn-sm" data-i18n="fam_msg_cta_site">🌐 Conhecer MessageSmith</a>
+              <a href="https://github.com/claudsan/messagesmith" target="_blank" rel="noopener"
+                class="btn btn-secondary btn-sm" data-i18n="fam_cta_repo">⭐ GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="synergy-box family-synergy">
+          <div class="synergy-flow">
+            <span class="synergy-node-hs">🔥 Hooksmith</span>
+            <span style="color:var(--fg-subtle);">⇄</span>
+            <span class="synergy-node-ls">⚡ LoadSmith</span>
+            <span style="color:var(--fg-subtle);">⇄</span>
+            <span class="synergy-node-ms">💜 MessageSmith</span>
+          </div>
+          <p data-i18n="fam_synergy">
+            <strong>Combo Completo no Desktop:</strong> Suba mocks HTTPS e callbacks no <strong>Hooksmith</strong>,
+            valide o fluxo e estresse a API no <strong>LoadSmith</strong>, e inspecione os eventos no <strong>Kafka / RabbitMQ</strong> ou faça replay de DLQs no <strong>MessageSmith</strong> — tudo 100% offline!
+          </p>
         </div>
       </div>
     </section>
@@ -752,8 +797,9 @@
       <p>
         <strong>LoadSmith</strong> — Local Smoke &amp; Load Forge • MIT License •
         <a href="https://github.com/claudsan/loadsmith" style="color:#34D399;">GitHub Repository</a> •
-        <span data-i18n="footer_sibling">App irmão:</span>
-        <a href="https://claudsan.github.io/hooksmith/" style="color:#FB923C;">Hooksmith</a>
+        <span data-i18n="footer_sibling">Apps irmãos:</span>
+        <a href="https://claudsan.github.io/hooksmith/" target="_blank" rel="noopener" style="color:#FB923C;">Hooksmith</a> ·
+        <a href="https://claudsan.github.io/messagesmith/" target="_blank" rel="noopener" style="color:#A78BFA;">MessageSmith</a>
       </p>
     </div>
   </footer>

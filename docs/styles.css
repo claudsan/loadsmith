@@ -17,6 +17,8 @@
   --brand-gradient: linear-gradient(135deg, #0EA5E9 0%, #10B981 100%);
   --hooksmith: #F97316;
   --hooksmith-soft: rgba(249, 115, 22, 0.13);
+  --messagesmith: #8B5CF6;
+  --messagesmith-soft: rgba(139, 92, 246, 0.14);
   --ok: #10B981;
   --info: #38BDF8;
   --warn: #F59E0B;
@@ -247,6 +249,19 @@ body {
   filter: brightness(1.07);
   transform: translateY(-1px);
   box-shadow: 0 6px 28px rgba(249, 115, 22, 0.48);
+}
+
+.btn-messagesmith {
+  background: linear-gradient(135deg, #8B5CF6 0%, #06B6D4 100%);
+  color: #fff;
+  font-weight: 700;
+  box-shadow: 0 4px 22px rgba(139, 92, 246, 0.32);
+}
+
+.btn-messagesmith:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 28px rgba(139, 92, 246, 0.48);
 }
 
 .btn-sm {
@@ -1130,101 +1145,156 @@ section {
   color: var(--fg);
 }
 
-/* Sibling App Section — Hooksmith */
-.sibling-showcase {
-  position: relative;
-  background:
-    radial-gradient(circle at 12% 20%, rgba(249, 115, 22, 0.17), transparent 52%),
-    radial-gradient(circle at 88% 82%, rgba(14, 165, 233, 0.14), transparent 52%),
-    var(--bg-panel);
-  border: 1px solid rgba(249, 115, 22, 0.44);
-  border-radius: 20px;
-  padding: 44px 40px;
-  box-shadow: 0 24px 68px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(249, 115, 22, 0.12);
+/* *Smith Family Section — Hooksmith, LoadSmith & MessageSmith */
+.family-grid {
   display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
-  gap: 36px;
-  align-items: center;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
 }
 
-.sibling-eyebrow {
-  display: inline-flex;
+.family-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-panel);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 26px;
+  transition: transform 0.18s, border-color 0.18s, box-shadow 0.18s;
+}
+
+.family-card:hover {
+  transform: translateY(-3px);
+}
+
+.family-card.family-hooksmith {
+  background: radial-gradient(circle at 15% 15%, rgba(249, 115, 22, 0.12), transparent 55%), var(--bg-panel);
+  border-color: rgba(249, 115, 22, 0.32);
+}
+
+.family-card.family-hooksmith:hover {
+  border-color: rgba(249, 115, 22, 0.6);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(249, 115, 22, 0.16);
+}
+
+.family-card.family-current {
+  background: radial-gradient(circle at 50% 12%, rgba(16, 185, 129, 0.13), transparent 55%), var(--bg-panel);
+  border-color: rgba(16, 185, 129, 0.55);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.48), 0 0 0 1px rgba(16, 185, 129, 0.16);
+}
+
+.family-card.family-messagesmith {
+  background: radial-gradient(circle at 85% 15%, rgba(139, 92, 246, 0.14), transparent 55%), var(--bg-panel);
+  border-color: rgba(139, 92, 246, 0.36);
+}
+
+.family-card.family-messagesmith:hover {
+  border-color: rgba(139, 92, 246, 0.68);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(139, 92, 246, 0.2);
+}
+
+.family-logo {
+  height: 60px;
+  display: flex;
   align-items: center;
-  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.family-logo img {
+  max-height: 54px;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.family-role {
   font-family: var(--font-mono);
-  font-size: 0.74rem;
-  font-weight: 800;
-  text-transform: uppercase;
+  font-size: 0.72rem;
+  font-weight: 700;
   letter-spacing: 0.08em;
-  padding: 5px 12px;
-  border-radius: 999px;
-  background: var(--hooksmith-soft);
-  border: 1px solid rgba(249, 115, 22, 0.42);
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.family-hooksmith .family-role {
   color: #FB923C;
+}
+
+.family-current .family-role {
+  color: #34D399;
+}
+
+.family-messagesmith .family-role {
+  color: #A78BFA;
+}
+
+.family-card h3 {
+  font-size: 1.32rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 10px;
+}
+
+.family-desc {
+  color: var(--fg-muted);
+  font-size: 0.92rem;
+  line-height: 1.55;
   margin-bottom: 16px;
 }
 
-.sibling-showcase h2 {
-  font-size: clamp(1.75rem, 3vw, 2.35rem);
-  font-weight: 800;
-  letter-spacing: -0.02em;
-  margin-bottom: 14px;
-  line-height: 1.2;
-}
-
-.sibling-showcase h2 .hooksmith-accent {
-  background: linear-gradient(90deg, #F97316, #FBBF24);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-.sibling-desc {
-  color: var(--fg-muted);
-  font-size: 1rem;
-  margin-bottom: 20px;
-}
-
-.sibling-pills {
+.family-pills {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 26px;
+  gap: 7px;
+  margin-bottom: 22px;
 }
 
-.sibling-pill {
+.family-pill {
   font-family: var(--font-mono);
-  font-size: 0.75rem;
+  font-size: 0.72rem;
   font-weight: 600;
-  padding: 5px 11px;
-  border-radius: 7px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--line-focus);
+  color: var(--fg-muted);
+}
+
+.family-hooksmith .family-pill {
   background: rgba(249, 115, 22, 0.1);
-  border: 1px solid rgba(249, 115, 22, 0.3);
+  border-color: rgba(249, 115, 22, 0.28);
   color: #FDBA74;
 }
 
-.sibling-actions {
+.family-current .family-pill {
+  background: var(--brand-soft);
+  border-color: rgba(16, 185, 129, 0.3);
+  color: #6EE7B7;
+}
+
+.family-messagesmith .family-pill {
+  background: var(--messagesmith-soft);
+  border-color: rgba(139, 92, 246, 0.32);
+  color: #C4B5FD;
+}
+
+.family-actions {
+  margin-top: auto;
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 10px;
 }
 
-.sibling-card-visual {
-  background: #0A0D13;
-  border: 1px solid rgba(249, 115, 22, 0.34);
-  border-radius: 16px;
-  padding: 28px 24px;
-  text-align: center;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 18px 44px rgba(0, 0, 0, 0.55);
-}
-
-.sibling-logo {
-  max-width: 250px;
-  width: 85%;
-  height: auto;
-  margin: 0 auto 18px;
-  display: block;
-  filter: drop-shadow(0 8px 24px rgba(249, 115, 22, 0.25));
+.family-current-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 8px;
+  background: var(--brand-soft);
+  border: 1px solid rgba(16, 185, 129, 0.4);
+  color: #34D399;
 }
 
 .synergy-box {
@@ -1235,8 +1305,15 @@ section {
   text-align: left;
 }
 
+.family-synergy {
+  margin-top: 24px;
+  padding: 20px 24px;
+  text-align: center;
+}
+
 .synergy-flow {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: center;
   gap: 10px;
@@ -1264,10 +1341,18 @@ section {
   color: #FB923C;
 }
 
+.synergy-node-ms {
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: var(--messagesmith-soft);
+  border: 1px solid rgba(139, 92, 246, 0.45);
+  color: #C4B5FD;
+}
+
 .synergy-box p {
-  font-size: 0.84rem;
+  font-size: 0.88rem;
   color: var(--fg-muted);
-  line-height: 1.5;
+  line-height: 1.55;
 }
 
 /* Shortcuts Grid */
@@ -1355,9 +1440,8 @@ footer a {
   .sim-kpi-grid {
     grid-template-columns: repeat(2, 1fr);
   }
-  .sibling-showcase {
+  .family-grid {
     grid-template-columns: 1fr;
-    padding: 32px 24px;
   }
   .nav-links {
     display: none;

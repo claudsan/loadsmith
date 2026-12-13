@@ -17,7 +17,7 @@
 <p align="center">
   🌐 <a href="README.md">English</a> · <a href="README.pt-BR.md">Português</a> · <strong>Español</strong>
   <br />
-  🚀 <a href="https://claudsan.github.io/loadsmith/"><strong>Sitio Oficial y Simulador Interactivo</strong></a> · 🔥 App Hermana: <a href="https://claudsan.github.io/hooksmith/"><strong>Hooksmith</strong></a>
+  🚀 <a href="https://claudsan.github.io/loadsmith/"><strong>Sitio Oficial y Simulador Interactivo</strong></a> · ⚡ Apps Hermanas: <a href="https://claudsan.github.io/hooksmith/"><strong>Hooksmith</strong></a> · <a href="https://claudsan.github.io/messagesmith/"><strong>MessageSmith</strong></a>
 </p>
 
 # LoadSmith — Manual de Uso
@@ -47,7 +47,7 @@ Funciona en tu propio ordenador, sin conexión, mantiene tus datos en local y ha
 9. [El Informe Ejecutivo (para gerentes)](#9-el-informe-ejecutivo-para-gerentes)
 10. [Idioma, atajos y consejos](#10-idioma-atajos-y-consejos)
 11. [Solución de problemas](#11-solución-de-problemas)
-12. [App Hermana — Hooksmith](#12-app-hermana--hooksmith)
+12. [Familia Smith — Hooksmith & MessageSmith](#12-familia-smith--hooksmith--messagesmith)
 
 ---
 
@@ -276,15 +276,19 @@ Usa el selector con banderas de la barra superior para alternar entre **English*
 
 ---
 
-## 12. App Hermana — Hooksmith
+## 12. Familia Smith — Hooksmith & MessageSmith
 
-**LoadSmith** tiene una aplicación hermana de escritorio creada con la misma filosofía local-first, sin nube y en 3 idiomas:
+**LoadSmith** forma parte de la **Familia \*Smith** — herramientas de escritorio creadas con la misma filosofía local-first, sin nube, en 3 idiomas y 100% open source (MIT):
 
 🔥 **[Hooksmith — Local API & Webhook Forge](https://claudsan.github.io/hooksmith/?lang=es)** ([Repositorio en GitHub](https://github.com/claudsan/hooksmith))
-
 - Abre **listeners HTTP y HTTPS** locales con certificados SSL autofirmados automáticos.
 - Inspecciona peticiones entrantes, crea **Reglas de Mock** con retraso configurable y dispara **callbacks asíncronos automáticos**.
-- **Flujo combinado:** simula pasarelas externas en **Hooksmith** durante el desarrollo y usa **LoadSmith** para validar el flujo completo y medir su capacidad bajo carga 100% offline.
+
+💜 **[MessageSmith — Local Kafka & RabbitMQ Forge](https://claudsan.github.io/messagesmith/)** ([Repositorio en GitHub](https://github.com/claudsan/messagesmith))
+- Hub de escritorio nativo unificado para **Apache Kafka y RabbitMQ** — sin Docker y con credenciales cifradas por el sistema operativo (`safeStorage`).
+- Inspecciona tópicos y colas con **Safe Peek** (sin perder mensajes), reenvía **DLQs** con throttling y Dry Run, monitorea el lag de consumers, gestiona **Schema Registry** y visualiza **Topología SVG y Salud**.
+
+⚡ **Flujo Combinado en el Escritorio:** simula pasarelas externas en **Hooksmith**, valida el flujo completo y su capacidad bajo carga en **LoadSmith**, e inspecciona los eventos generados en **Kafka / RabbitMQ** (o reenvía DLQs) en **MessageSmith** — 100% offline.
 
 ---
 
